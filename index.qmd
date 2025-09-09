@@ -1,0 +1,118 @@
+---
+format: html
+editor: source
+toc: true
+title-block-banner: "#0057b8"
+---
+
+## Steps to Consider
+Consider the seven steps for evaluating whether to **Build** or **Buy** a software solution:
+
+### 1. Clarify the problem
+What are you actually trying to solve?
+
+What KPIs matter? How will you know if you have been successful?
+
+Is this issue unique to your model?
+
+What should be accomplished now vs later?
+
+Who owns this? Who needs to be consulted?
+
+### 2. Learn user needs
+Interview your team members:
+
+* Frontline users
+* Operations team members
+* Leadership
+
+Map out core workflows in swimlanes
+
+Understand constraints and data
+
+
+### 3. Build a scorecard
+Things to consider:
+
+* Mission Fit
+* Time to Value
+* Total Cost of Ownership
+* Capacity & Support
+* Integrations / Compliance
+* Risk & Sustainability
+
+Be up front about non-negotiables
+
+
+### 4. Scan the market / Assess capacity
+Assess 3-5 off-the-shelf options by comparing with user needs
+
+Consider your current stack
+
+Be aware of lock-in risks
+
+Hybrid approaches might begin to emerge as options
+
+* Off-the-shelf options cover majority of functionality, but some lightweight building might be necessary to stitch it all together
+
+
+### 5. Estimate TCO and TTV
+**Total Cost of Ownership** includes:
+
+* Implementation costs
+* Operational costs
+* Maintenance & support costs
+
+Make sure to account for change management
+
+How long until your organization sees value from the new tool (time to value?)
+
+
+### 6. Prove Value
+For **building**: 
+Demos are great…sandboxes are better
+
+For **buying**:
+Experiment with the simplest version of a build
+
+Refer back to your success criteria
+
+
+### 7. Choose Path
+Combine weighted scores & pilot evidence
+
+Determine implementation plan
+
+
+## Scenarios
+
+Consider the following questions for one of the scenarios:
+
+1. What problem are you trying to solve?
+2. What KPIs do you need to consider in order to understand if you have been successful or not?
+3. Who would you need to talk to in the organization to understand the current state and the future state of the new tool? What information would you need to gather from them?
+4. What elements do you think should be included on a scorecard? How would you weight the elements? Why?
+5. What would be important to consider in evaluating the total cost of ownership?
+
+::: {.panel-tabset}
+
+### Case A
+
+#### Replace the Donor CRM for a Local Food Bank
+River City Food Bank is racing toward a major spring campaign while running a 10-year-old donor CRM that frequently drops online gifts, produces an estimated 18% duplicate rate, and forces finance to reconcile forecasts by hand. The ecosystem around the CRM includes WordPress for forms, Mailchimp for email, QuickBooks for accounting, and a separate volunteer tool—none of which connect cleanly. Leadership is under pressure to improve forecasting credibility and board reporting without disrupting donations during the five-month run-up to the campaign.
+
+The organization faces a Year-1 cap near $65k with ~$20k in ongoing annual costs, and has only a 0.5 FTE operations analyst to shepherd a transition. A board member’s firm has offered 150 pro-bono engineering hours, which could accelerate custom work or integration—but also adds governance and continuity questions. About a quarter of donors prefer Spanish-language communications, and the team has promised accessible donor experiences. A small pantry merger is planned next year, bringing 5,000 additional donor records that will need to be migrated and deduplicated.
+
+### Case B
+
+#### Volunteer Scheduling & Messaging
+TutorsUnited coordinates 600 weekly volunteers across 14 schools using Google Forms/Sheets, Mailchimp, and a third-party background-check portal. The new semester begins in eight weeks, but no-shows hover around 24%, double bookings irritate school partners, and a non-technical operations coordinator spends roughly 25 hours a week on manual scheduling. Program staff want bilingual SMS (English/Spanish) with auditable opt-in/out, calendar sync for site leads, and smooth background-check status flows to speed onboarding.
+
+Resources are tight: a setup budget around $15k, ~$12k per year ongoing, and a volunteer developer who can contribute roughly five hours per week. ADA compliance and school-district data-sharing addenda shape requirements, while SMS volumes (and costs) are likely to spike near testing dates and semester transitions. Matching volunteers to subjects and school locations is nuanced; staff believe better matching logic could cut no-shows, but they’re unsure whether that logic must be custom or can be configured in an off-the-shelf platform.
+
+### Case C
+
+#### Housing Stability Pilot Analytics
+Harbor Housing Alliance must deliver compliant dashboards within four months for an 18-month county-funded pilot tracking post-shelter housing stability. The county’s HMIS is the mandated system of record with limited custom fields and slow vendor queues. Field staff need tablet-friendly, occasionally offline intake; consent capture must support revocation with an auditable trail; and leadership wants to avoid double entry. API quotas, county procurement timelines (up to ~90 days for add-ons), and sensitive PII heighten the stakes.
+
+Year-1 funding totals about $120k, with future operating funds uncertain (~$40k/year hoped). The internal team includes a product-savvy PM and a 0.5 FTE analyst but no engineers. Funders expect clear outcome dashboards (e.g., rent burden, mediation touches, 90-day retention), and county IT will scrutinize security posture, data minimization, role-based access, backup/restore expectations, and export formats. Adoption risk is real: outreach workers have historically resisted clunky HMIS screens in the field.
